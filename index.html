@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ASCII Video Speler</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="controls">
+    <input type="file" id="videoInput" accept="video/*">
+    <button id="uploadBtn">Kies Filmpje</button>
+    <button id="playPauseBtn" disabled>Play / Pauze</button>
+  </div>
+
+  <!-- Verborgen video- en canvas-elementen om de frames te scannen -->
+  <video id="video" playsinline muted loop hidden></video>
+  <canvas id="canvas" hidden></canvas>
+
+  <!-- Hier verschijnt de ASCII-art -->
+  <pre id="asciiOutput">Kies een filmpje om te starten...</pre>
+
+  <script src="script.js"></script>
+</body>
+</html>
