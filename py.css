@@ -1,0 +1,48 @@
+body {
+  background-color: #111;
+  color: #00ff66;
+  font-family: monospace;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0;
+  padding: 20px;
+}
+
+.controls {
+  margin-bottom: 20px;
+  display: flex;
+  gap: 10px;
+}
+
+/* Verberg de standaard saaie bestandsknop */
+input[type="file"] {
+  display: none;
+}
+
+button {
+  background-color: #222;
+  color: #00ff66;
+  border: 1px solid #00ff66;
+  padding: 10px 20px;
+  font-family: monospace;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover:not(:disabled) {
+  background-color: #00ff66;
+  color: #111;
+}
+
+button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+#asciiOutput {
+  font-size: 8px;
+  line-height: 8px;
+  letter-spacing: 2px;
+  user-select: none;
+}
